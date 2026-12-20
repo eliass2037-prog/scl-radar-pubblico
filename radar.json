@@ -1,8 +1,8 @@
 {
   "localita": "Locarno",
-  "precipitazioni_mm_h": 1.28,
-  "aggiornamento": "2026-12-20T02:40:00+00:00",
+  "precipitazioni_mm_h": 0.98,
+  "aggiornamento": "2026-12-20T02:45:00+00:00",
   "stato": "ok",
   "fonte": "MeteoSvizzera RZC",
-  "file": "rzc263540240vl.001.h5"
+  "file": "rzc263540245vl.001.h5"
 }
